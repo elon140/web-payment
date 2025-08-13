@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> PAYMENT</title>
+  <style>
+    @import url('https://files.catbox.moe/wkg4g7.jpeg');
+
+    body {
+      margin: 0;
+      padding: 30px 15px;
+      font-family: 'Share Tech Mono', monospace;
+      background: #000;
+      color: #00ff99;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      background-image: linear-gradient(to bottom, #000000, #001a00);
+      animation: matrixScroll 30s linear infinite;
+    }
+
+    @elonisheree1 {
+      from { background-position: 0 0; }
+      to { background-position: 0 1000px; }
+    }
+
+    h1 {
+      color: #00ffcc;
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .thumbnail {
+      width: 160px;
+      height: 160px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #00ff99;
+      margin: 20px 0;
+    }
+
+    .section {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 100%;
+      max-width: 350px;
+      margin-bottom: 40px;
+    }
+
+    .product-card {
+      background: rgba(0, 30, 0, 0.6);
+      border: 1px solid #00ff99;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 0 15px #004d26;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .product-card:hover {
+      background: rgba(0, 50, 0, 0.7);
+      transform: scale(1.03);
+    }
+
+    .product-title {
+      font-size: 1.1em;
+      font-weight: bold;
+      color: #00ffcc;
+    }
+
+    .price {
+      font-size: 0.95em;
+      margin: 6px 0;
+      color: #66ffcc;
+    }
+
+    .product-detail {
+      display: none;
+      margin-top: 8px;
+      font-size: 0.85em;
+      color: #99ffcc;
+      white-space: pre-line;
+    }
+
+    button {
+      background-color: #00ff99;
+      color: black;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-family: inherit;
+      box-shadow: 0 0 10px #00ff99;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    hr {
+      width: 80%;
+      border: none;
+      height: 1px;
+      background-color: #004400;
+      margin: 30px 0;
+    }
+
+    .note {
+      color: #ccc;
+      font-size: 0.9em;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Elon Payment</h1>
+  <img src="https://files.catbox.moe/wkg4g7.jpeg" class="thumbnail" />
+
+  <!-- QRIS & DUKUNGAN -->
+  <div class="section">
+    <button onclick="window.open('https://files.catbox.moe/oqz2tq.jpg', '_blank')">QRIS</button>
+    <button onclick="event.preventDefault()">DANA: 087738241760 Nama: aska</button>
+    <button onclick="event.preventDefault()">TELEGRAM ELON : @elonisheree1</button>
+  </div>
+  <div class="note">All Produk : <strong>E L O N</strong></div>
+
+  <hr />
+
+  <!-- Produk Section -->
+  <div class="section">
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Murband</div>
+      <div class="product-detail">
+benefit
+-------------------------------
+- Bisa Open Jasband
+- Bisa ban riper
+- Bisa ban penipu
+- Bisa ban lonte vcs
+- Bisa ban guru
+- Bisa Ban Mantan
+- Full Tutor sampe bisa
+- Mt Private
+- Free Rinem apk cek ban
+- Mt gacor
+- Mt Up Tiap hari
+- Anti ampasz
+--------------------------------
+harga?: 25k
+      </div>
+    </div>
+    
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Jasbug</div>
+      <div class="product-detail">
+List harga jasbug:
+-------------------------------
+- 5.000
+- Bisa request efek bugnya
+- Sc gacor
+- Anti ampasz
+-------------------------------
+      </div>
+    </div>
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Script Hefaistos hades</div>
+      <div class="product-detail">
+list harga     
+-------------------------------
+- 100 Full update permanen
+- 70k No up 
+-------------------------------
+      </div>
+    </div>
+    
+        <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Script Void Storm</div>
+      <div class="product-detail">
+list harga
+--------------------------------
+- 130k Full update perma
+- 110k 3x update
+- 70k No up 
+--------------------------------
+      </div>
+    </div>
+    
+           <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Script  Lulzsec</div>
+      <div class="product-detail">
+list harga
+--------------------------------
+- 60k Full update perma
+- 40k no up
+--------------------------------
+      </div>
+    </div>
+           <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">Panel Run</div>
+      <div class="product-detail">
+list harga
+--------------------------------
+1 gb - 1k
+2 gb - 2k
+3 gb - 3k
+4 gb - 4k
+5 gb - 5k
+6 gb - 6k
+7 gb - 7k
+8 gb - 8k
+9 gb - 9k
+unlimited - 10k
+--------------------------------
+      </div>
+    </div>
+    
+    
+    <div class="product-card"
+      onclick="toggleDetail(this)">
+      <div class="product-title">Nokos All Negara</div>
+      <div class="product-detail">
+list harga
+--------------------------------
+-𝙽𝙾𝙺𝙾𝚂 𝙸𝙽𝙳𝙾 𝟼.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝙿𝙷 𝟻.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝙺𝙴𝙽𝚈𝙰 𝟻.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝚅𝙸𝙴𝚃𝙽𝙰𝙼 𝟻.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝚁𝚄𝚂𝙸𝙰 𝟷𝟻.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝚄𝙺𝚁𝙰𝙸𝙽𝙴 𝟿.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝙽𝙾𝙺𝙾𝚂 𝙲𝙷𝙸𝙸𝙽𝙰 𝟷𝟾.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝙼𝚈𝙰𝙽𝙼𝙰𝚁 𝟷𝟶.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝙼𝙰𝙻𝙰𝚈 𝟷𝟸.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝙿𝙾𝙻𝙰𝙽𝙳 𝟸𝟸.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝙴𝙽𝙶𝙻𝙰𝙽𝙳 𝟷𝟽.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝙻𝙰𝙾𝚂 𝟿.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝚁𝙾𝙼𝙰𝙽𝙸𝙰 𝟷𝟽.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝙲𝙰𝙽𝙰𝙳𝙰 𝟷𝟶.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝙽𝙰𝚁𝙾𝙲𝙲𝙾 𝟾.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝙰𝚁𝙶𝙴𝙽𝚃𝙸𝙽𝙰 𝟷𝟻.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝚃𝙷𝙰𝙸𝙻𝙰𝙽𝙳 𝟷𝟷.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝚃𝚄𝚁𝙺𝙴𝚈 𝟸𝟷.𝟶𝟶𝟶
+-𝙽𝙾𝙺𝙾𝚂 𝙿𝙾𝚁𝚃𝚄𝙶𝙰𝙻 𝟸𝟿.𝟶𝟶𝟶
+--------------------------------
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleDetail(card) {
+      const detail = card.querySelector('.product-detail');
+      detail.style.display = detail.style.display === 'block' ? 'none' : 'block';
+    }
+  </script>
+
+</body>
+</html>
